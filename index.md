@@ -31,7 +31,7 @@ Data Science Analyst, Bank of New York (2024–2026)
 
 **Northwestern University**
 
-Ph.D. in Computer Science, 2026–present
+Ph.D. student in Computer Science, 2026–present
 
 **Swarthmore College**
 
